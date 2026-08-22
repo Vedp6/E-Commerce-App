@@ -10,9 +10,9 @@
 
 <br/>
 
-![GitHub stars](https://img.shields.io/github/stars/Vedp6/YOUR-REPO?style=for-the-badge\&logo=github\&color=yellow)
-![GitHub forks](https://img.shields.io/github/forks/Vedp6/YOUR-REPO?style=for-the-badge\&logo=github\&color=blue)
-![GitHub issues](https://img.shields.io/github/issues/Vedp6/YOUR-REPO?style=for-the-badge\&color=red)
+![GitHub stars](https://img.shields.io/github/stars/Vedp6/E-Commerce-App?style=for-the-badge\&logo=github\&color=yellow)
+![GitHub forks](https://img.shields.io/github/forks/Vedp6/E-Commerce-App?style=for-the-badge\&logo=github\&color=blue)
+![GitHub issues](https://img.shields.io/github/issues/Vedp6/E-Commerce-App?style=for-the-badge\&color=red)
 ![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 
 </div>
